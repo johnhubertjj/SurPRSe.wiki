@@ -9,7 +9,7 @@ All scripts are contained on the master branch within the PRS_set_whole_genome_p
 _Most_ of the current scripts can remain unaltered for analysis, all changes should be made to the config file found at:  
 **Schizophrenia_PRS_pipeline_scripts/PRS_set_whole_genome_pipeline/PRS_arguments_script.sh**
 
-Please refer to the [tutorial](Example prs tutorial) and the [Debugging](Debugging_long_version) pages for more info
+Please refer to the [tutorial](Example_PRS_tutorial_for_Raven) and the [Debugging](Debugging_long_version) pages for more info
 
 
 
